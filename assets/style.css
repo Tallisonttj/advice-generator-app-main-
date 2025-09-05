@@ -1,0 +1,79 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+}
+
+:root{
+--blue200: hsl(193, 38%, 86%);
+--green300: hsl(150, 100%, 66%);
+--blue600: hsl(217, 19%, 38%);
+--blue900: hsl(217, 19%, 24%);
+--blue950: hsl(218, 23%, 16%);
+
+}
+
+body{
+    background-color: var(--blue950);
+    margin: 20px;
+}
+
+.quoteArea{
+    background-color: var(--blue900);
+    border-radius: 10px;
+    margin-top: 150px;
+    margin-bottom: 50px;
+    padding: 0 20px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+.quoteArea p{
+    color: var(--green300);
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-align: center;
+    margin: 20px;
+}
+.quoteArea h1{
+    color: var(--blue200);
+    font-weight: bold;
+    font-size: 28px;
+    text-align: center;
+    padding: 2px;
+}
+button{
+    background-color: var(--green300);
+    padding: 18px;
+    display: flex;
+    border: 0;
+    border-radius: 50%;
+    position: relative;
+    top: 30px;
+}
+button:hover{
+   box-shadow: 0px 0px 20px var(--green300);
+}   
+.attribution {
+  margin-top: 20px;
+  bottom: 10px;
+  font-size: 11px;
+  text-align: center;
+  color: var(--blue600);
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+@media (width > 668px){
+    .quoteArea{
+        max-width: 1440px;
+        width: 40%;
+        margin: 150px auto;
+    }
+}
